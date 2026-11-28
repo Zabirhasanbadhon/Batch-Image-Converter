@@ -1,0 +1,6 @@
+# ZaBir Batch Image Converter - runtime dependencies
+Pillow>=10.1.0
+
+# Optional: enables drag & drop of files/folders onto the gallery.
+# tkinter itself ships with the standard Python installer.
+# tkinterdnd2>=0.3.0
