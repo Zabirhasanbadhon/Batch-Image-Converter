@@ -1,4 +1,4 @@
-# 🖼️ ZaBir Batch Image Converter
+# 🖼️ ZaBir-Batch Image Converter
 
 <p align="center">
   <strong>A Modern Desktop Tool for Batch Image Processing</strong>
@@ -19,7 +19,7 @@
 
 ## ✨ Overview
 
-**ZaBir Batch Image Converter** is a feature-rich desktop utility designed to simplify image processing.
+**ZaBir-Batch Image Converter** is a feature-rich desktop utility designed to simplify image processing.
 
 Instead of editing images one by one, you can import entire folders, configure conversion and optimization settings, preview the results, and process hundreds of images together.
 
@@ -325,5 +325,5 @@ Python Developer | Machine Learning Enthusiast | Desktop Application Developer
 ---
 
 <p align="center">
-  <strong>ZaBir Batch Image Converter</strong>
+  <strong>ZaBir-Batch Image Converter</strong>
 </p>
